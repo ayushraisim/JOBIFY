@@ -27,7 +27,7 @@ const Login = () => {
   const loginDemoTestUser = async () =>{
     const data = {
       email :'test@test.com',
-      password :'secret123',
+      password :'12345678',
     }
     try{
       await customFatch.post('/auth/login',data);
